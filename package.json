@@ -1,0 +1,11 @@
+{
+  "name": "session-manager-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Guarda, organiza y restaura sesiones de pestañas.",
+  "scripts": {
+    "lint": "eslint src",
+    "build": "node ../tools/check-project.mjs ."
+  }
+}

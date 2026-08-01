@@ -1,0 +1,157 @@
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --muted: #64748b;
+  --bg: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--bg);
+  width: 420px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--primary);
+  color: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 15px;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+button.primary:hover {
+  background: var(--primary-dark);
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+section {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.save-row {
+  display: flex;
+  gap: 6px;
+}
+
+input[type="text"],
+input[type="search"],
+select {
+  padding: 5px 7px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+#sessionName {
+  flex: 1;
+  min-width: 0;
+}
+
+#search {
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.save-result {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--primary-dark);
+}
+
+#sessionList {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.session-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.session-item:last-child {
+  border-bottom: none;
+}
+
+.session-item .info {
+  flex: 1;
+  min-width: 0;
+}
+
+.session-item .name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session-item .meta {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.session-item .actions {
+  display: flex;
+  gap: 4px;
+}
+
+.session-item .actions button {
+  padding: 3px 8px;
+  font-size: 11px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.session-item .actions button:hover {
+  background: #eef2ff;
+}
+
+footer {
+  padding: 8px 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+#empty {
+  text-align: center;
+  padding: 16px 0;
+  color: var(--muted);
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session Manager Pro</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Session Manager</h1>
+      <button id="openDashboard" class="ghost">Panel</button>
+    </header>
+
+    <section id="saveSection">
+      <div class="save-row">
+        <input id="sessionName" type="text" placeholder="Nombre de la sesión" />
+        <select id="projectSelect"></select>
+        <button id="saveBtn" class="primary">Guardar</button>
+      </div>
+      <div id="saveResult" class="save-result" hidden></div>
+    </section>
+
+    <section id="listSection">
+      <input id="search" type="search" placeholder="Buscar sesiones…" />
+      <div id="sessionList"></div>
+      <div id="empty" hidden>No hay sesiones guardadas.</div>
+    </section>
+
+    <footer id="countFooter"></footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

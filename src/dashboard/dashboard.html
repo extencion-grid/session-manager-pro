@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session Manager Pro — Panel</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside id="sidebar">
+        <h1>Session Manager</h1>
+        <button id="addProject" class="wide">+ Nuevo proyecto</button>
+        <div id="projectForm" hidden>
+          <input id="projectName" type="text" placeholder="Nombre" />
+          <select id="projectColor">
+            <option value="#4f46e5">Índigo</option>
+            <option value="#16a34a">Verde</option>
+            <option value="#dc2626">Rojo</option>
+            <option value="#2563eb">Azul</option>
+            <option value="#d97706">Ámbar</option>
+            <option value="#db2777">Rosa</option>
+          </select>
+          <button id="projectCreate">Crear</button>
+        </div>
+        <nav id="projectList"></nav>
+      </aside>
+
+      <main id="main">
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Buscar sesiones…" />
+          <button id="saveBtn" class="primary">Guardar sesión</button>
+          <button id="exportBtn">Exportar</button>
+          <button id="importBtn">Importar</button>
+          <input id="importFile" type="file" accept="application/json" hidden />
+        </div>
+
+        <section id="stats"></section>
+
+        <div id="sessionsGrid"></div>
+        <div id="empty" hidden>No hay sesiones. Guarda una desde el popup o con el botón superior.</div>
+      </main>
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>
